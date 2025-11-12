@@ -257,25 +257,36 @@
 ### World-Class Expertise
 
 **Happy Umukoro - Founder & CEO**
-- Laboratory Scientist (NISLT certified)
-- AI & EdTech Enthusiast
+
+![Happy Umukoro](https://i.imgur.com/Py3bWNH.png)
+
+- Science Lab Scientist (NISLT certified)
+- AI Software Engineer
+- Software Developer
+- EdTech Innovator
 - 5+ years education technology experience
+- Built to 10K users in 12 months
 - Contact: smartxpress74@gmail.com | +234 902 077 9297
+- LinkedIn: [Happy Umukoro](https://linkedin.com/in/happy-umukoro-nislt-b62b07129)
+- GitHub: [princeigho74](https://github.com/princeigho74)
 
 **Engineering Team**
 - Full-stack developers with AI/ML expertise
-- Former engineers from Google, Microsoft
+- Former engineers from top tech companies
 - Combined 50+ years experience
+- Specialized in educational technology
 
 **Education Team**
 - Certified educators & curriculum designers
 - Experts across all education levels
 - Content creators with proven track records
+- Instructional design specialists
 
 **Advisory Board**
 - EdTech industry veterans
-- Former executives from Coursera, Khan Academy
+- Former executives from leading platforms
 - Education policy experts
+- AI/ML research advisors
 
 ---
 
